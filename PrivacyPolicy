@@ -1,0 +1,5 @@
+Política de Privacidad de IP Checker
+
+Esta aplicación no recopila, almacena ni comparte información personal del usuario.
+Únicamente realiza consultas de la IP pública mediante servicios externos (api.ipify.org) y obtiene la IP privada del dispositivo localmente.
+No se guarda información en servidores ni se comparte con terceros.
